@@ -1,0 +1,6 @@
+n=16 T0=2.352934267515801 minimal forbidden cliques=1684
+HiGHS status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) t 22.2
+wrote data/results.json
+max monochromatic clique weight = 2.352934267515801 attained at [2, 3]; T0=2.352934267515801
+negative controls rejected as required
+VERIFY PASS: f(n)=1/log2+1/log3 for 3<=n<=16
