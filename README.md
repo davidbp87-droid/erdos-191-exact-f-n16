@@ -43,3 +43,12 @@ mathematics. Not peer reviewed.
 Publication consent: yes.
 
 Signed: David Balsa <davidbp87@gmail.com>
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission g0lsef: VERIFIED)
+
+The value checks out, and the reviewer found colourings showing
+f(n) = 1/log 2 + 1/log 3 still holds up to n = 25. That extension to
+n = 25 is the reviewer's (2026-12-27), cited here, not claimed as
+computed in this package (own claim: n ≤ 16). The natural next step,
+per the reviewer, is the first n where the value goes up. Still
+finite/partial, no prize.
